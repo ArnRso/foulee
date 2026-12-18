@@ -297,7 +297,7 @@
 			repositoryURL = "https://github.com/sparkle-project/Sparkle";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.10.0;
+				minimumVersion = 2.11.0;
 			};
 		};
 		F0F0F0F00000000000000097 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
